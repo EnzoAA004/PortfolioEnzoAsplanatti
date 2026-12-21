@@ -1,743 +1,113 @@
 <!doctype html>
-<html lang="es" data-theme="light">
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <script>
-      (() => {
-        try {
-          const savedTheme = localStorage.getItem("portfolio-theme");
-          document.documentElement.dataset.theme = savedTheme === "dark" ? "dark" : "light";
-        } catch (_) {
-          document.documentElement.dataset.theme = "light";
-        }
-      })();
-    </script>
-    <meta
-      name="description"
-      content="Portfolio de Enzo Asplanatti, Software Engineer con foco en Backend y experiencia end-to-end en Cloud/Delivery, Frontend, Mobile, Data & AI, sistemas distribuidos y producto."
-    />
-    <meta name="theme-color" content="#f4f1e8" />
-    <meta property="og:type" content="website" />
-    <meta property="og:title" content="Enzo Asplanatti | Software Engineer" />
-    <meta property="og:description" content="Software Engineering portfolio: backend, cloud delivery, frontend, mobile, data & AI, distributed systems and product engineering." />
-    <meta property="og:url" content="https://enzoaa004.github.io/PortfolioEnzoAsplanatti/" />
-    <meta property="og:image" content="https://enzoaa004.github.io/PortfolioEnzoAsplanatti/og-default.svg" />
-    <meta property="og:image:alt" content="Enzo Asplanatti — Software Engineer portfolio" />
-    <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="Enzo Asplanatti | Software Engineer" />
-    <meta name="twitter:description" content="Backend, cloud delivery, frontend, mobile, data &amp; AI, distributed systems and product engineering." />
-    <meta name="twitter:image" content="https://enzoaa004.github.io/PortfolioEnzoAsplanatti/og-default.svg" />
-    <link rel="canonical" href="https://enzoaa004.github.io/PortfolioEnzoAsplanatti/" />
-    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet" />
-    <script type="application/ld+json">
-      {
-        "@context": "https://schema.org",
-        "@type": "Person",
-        "name": "Enzo Andrea Asplanatti",
-        "url": "https://enzoaa004.github.io/PortfolioEnzoAsplanatti/",
-        "sameAs": [
-          "https://github.com/EnzoAA004",
-          "https://www.linkedin.com/in/enzo-asplanatti"
-        ],
-        "jobTitle": "Software Engineer",
-        "alumniOf": {
-          "@type": "CollegeOrUniversity",
-          "name": "Universidad Argentina de la Empresa"
-        }
-      }
-    </script>
-    <title>Enzo Asplanatti | Software Engineer</title>
-    <link rel="stylesheet" href="styles.css" />
-    <link rel="stylesheet" href="project-visuals.css" />
-    <link rel="stylesheet" href="theme.css" />
-    <link rel="stylesheet" href="readability.css" />
-    <link rel="stylesheet" href="engineering-index.css" />
-  </head>
-  <body>
-    <div class="page-loader" aria-hidden="true">
-      <div class="loader-mark">EA<span>°</span></div>
-      <div class="loader-line"><i></i></div>
-      <span class="loader-copy">ENGINEERING / PORTFOLIO</span>
-    </div>
-    <div class="pointer-glow" aria-hidden="true"></div>
-    <div class="noise-layer" aria-hidden="true"></div>
-    <a class="skip-link" href="#main">Saltar al contenido</a>
-
-    <header class="site-header">
-      <div class="container nav-wrap">
-        <a class="brand magnetic" href="#top" aria-label="Enzo Asplanatti, inicio">
-          <span class="brand-mark">EA<span>°</span></span>
-          <span class="brand-copy">
-            <strong>Enzo Asplanatti</strong>
-            <small>Software Engineer</small>
-          </span>
-        </a>
-
-        <nav class="nav-links" id="primaryNav" aria-label="Navegación principal">
-          <a href="#featured-work" data-es="Trabajo" data-en="Work">Trabajo</a>
-          <a href="#engineering-index" data-es="Índice" data-en="Index">Índice</a>
-          <a href="#capabilities" data-es="Capacidades" data-en="Capabilities">Capacidades</a>
-          <a href="#about" data-es="Perfil" data-en="About">Perfil</a>
-          <a href="#contact" data-es="Contacto" data-en="Contact">Contacto</a>
-        </nav>
-
-        <div class="nav-actions">
-          <span class="nav-status"><i></i><span data-es="Disponible" data-en="Available">Disponible</span></span>
-          <button class="theme-toggle magnetic" id="themeToggle" type="button" aria-label="Cambiar a tema oscuro" title="Tema">
-            <span class="theme-icon theme-icon-sun" aria-hidden="true">☀</span>
-            <span class="theme-icon theme-icon-moon" aria-hidden="true">☾</span>
-          </button>
-          <button class="lang-toggle magnetic" id="langToggle" type="button" aria-label="Cambiar idioma">EN</button>
-          <button class="menu-toggle" id="menuToggle" type="button" aria-label="Abrir menú" aria-expanded="false">
-            <span></span><span></span>
-          </button>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b1425">
+  <meta name="description" content="Enzo Asplanatti — Software Engineer enfocado en Backend, Full Stack e inteligencia artificial aplicada. Conocé MIRAL, tesis de Ingeniería Informática aprobada con 9/10, y proyectos seleccionados.">
+  <link rel="canonical" href="https://enzoaa004.github.io/PortfolioEnzoAsplanatti/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Enzo Asplanatti — Software Engineer">
+  <meta property="og:description" content="Backend, Full Stack e IA aplicada. Conocé MIRAL: una plataforma académica de análisis asistido de resonancias magnéticas.">
+  <meta property="og:url" content="https://enzoaa004.github.io/PortfolioEnzoAsplanatti/">
+  <meta property="og:image" content="https://enzoaa004.github.io/PortfolioEnzoAsplanatti/og-default.svg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="portfolio-refresh.css">
+  <script defer src="portfolio-refresh.js"></script>
+  <title>Enzo Asplanatti — Software Engineer | Portfolio</title>
+</head>
+<body>
+  <a class="skip" href="#content" data-es="Ir al contenido" data-en="Skip to content">Ir al contenido</a>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Principal">
+      <a class="logo" href="#top" aria-label="Enzo Asplanatti, inicio"><span class="logo-symbol">EA<span>.</span></span><span class="logo-caption">ENZO ASPLANATTI<small>SOFTWARE ENGINEER</small></span></a>
+      <div class="nav-items">
+        <a href="#miral" data-es="Tesis" data-en="Thesis">Tesis</a>
+        <a href="#projects" data-es="Proyectos" data-en="Projects">Proyectos</a>
+        <a href="#about" data-es="Sobre mí" data-en="About">Sobre mí</a>
+        <a href="#contact" data-es="Contacto" data-en="Contact">Contacto</a>
+      </div>
+      <div class="nav-right"><button class="lang-switch" type="button" data-lang-toggle aria-label="Switch to English">EN</button><a class="nav-cta" href="mailto:enzoandreaasplanatti@gmail.com" data-es="Hablemos ↗" data-en="Let's talk ↗">Hablemos ↗</a></div>
+    </nav>
+  </header>
+  <main id="content">
+    <section class="hero" id="top">
+      <div class="hero-ambient"></div>
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="eyebrow bright"><span class="live-dot"></span><span data-es="BACKEND · FULL STACK · IA APLICADA" data-en="BACKEND · FULL STACK · APPLIED AI">BACKEND · FULL STACK · IA APLICADA</span></div>
+          <h1><span data-es="Software que" data-en="Software that">Software que</span><br><span class="text-gradient" data-es="resuelve." data-en="makes an impact.">resuelve.</span></h1>
+          <p class="hero-intro" data-es="Soy Enzo. Diseño y desarrollo productos digitales, conectando backend, interfaces e inteligencia artificial. Me interesa que las ideas lleguen a funcionar en el mundo real." data-en="I'm Enzo. I design and build digital products, connecting backend, interfaces and artificial intelligence. I care about turning ideas into working software.">Soy Enzo. Diseño y desarrollo productos digitales, conectando backend, interfaces e inteligencia artificial. Me interesa que las ideas lleguen a funcionar en el mundo real.</p>
+          <div class="hero-actions"><a class="btn btn-primary" href="#miral"><span data-es="Conocé mi tesis" data-en="Explore my thesis">Conocé mi tesis</span><span aria-hidden="true">↗</span></a><a class="btn btn-outline" href="#projects"><span data-es="Otros proyectos" data-en="More projects">Otros proyectos</span><span aria-hidden="true">↓</span></a></div>
+          <div class="hero-credential"><span class="credential-icon" aria-hidden="true">✦</span><div><strong data-es="Tesis de Ingeniería Informática aprobada · 9/10" data-en="Computer Engineering thesis passed · 9/10">Tesis de Ingeniería Informática aprobada · 9/10</strong><small data-es="UADE · Diciembre de 2026 · Instancia final de carrera" data-en="UADE · December 2026 · Final stage of degree">UADE · Diciembre de 2026 · Instancia final de carrera</small></div></div>
+        </div>
+        <div class="hero-visual" aria-label="Vista de MIRAL">
+          <div class="hero-orbit orbit-one"></div><div class="hero-orbit orbit-two"></div>
+          <div class="preview-heading"><span class="tiny-square"></span><span data-es="PROYECTO DESTACADO / 2026" data-en="FEATURED PROJECT / 2026">PROYECTO DESTACADO / 2026</span><span>01 / 04</span></div>
+          <div class="preview-window"><div class="window-bar"><span class="window-dots"><i></i><i></i><i></i></span><span>MIRAL / WORKSPACE</span><span class="window-tag">UI</span></div><img src="assets/miral-worklist.png" alt="Interfaz real del prototipo MIRAL con lista de estudios académicos desidentificados" loading="eager" fetchpriority="high"></div>
+          <div class="preview-float"><span class="float-icon">✳</span><div><strong>MIRAL</strong><small data-es="Producto + IA + revisión humana" data-en="Product + AI + human review">Producto + IA + revisión humana</small></div></div>
+          <div class="preview-index">01 <span>—</span> 26</div>
         </div>
       </div>
-    </header>
+      <div class="container hero-bottom"><span data-es="INGENIERÍA CON ENFOQUE EN PRODUCTO" data-en="PRODUCT-ORIENTED ENGINEERING">INGENIERÍA CON ENFOQUE EN PRODUCTO</span><span>BUENOS AIRES · ARGENTINA</span><a href="#miral" aria-label="Desplazarse a MIRAL">↓</a></div>
+    </section>
 
-    <main id="main">
-      <section class="hero hero-v2" id="top">
-        <div class="hero-grid-overlay" aria-hidden="true"></div>
-        <div class="container hero-shell">
-          <div class="hero-copy">
-            <div class="hero-meta motion-up">
-              <span>BA / ARG</span>
-              <span>UADE / FINAL YEAR</span>
-              <span>47 / 52 UADE</span>
-              <span>2026</span>
-            </div>
+    <section class="intro-strip" aria-label="Especialidades"><div class="container intro-strip-inner"><span data-es="De la idea al producto." data-en="From idea to product.">De la idea al producto.</span><div><span>Java / Spring Boot</span><span>React / TypeScript</span><span>Python / AI</span><span>Cloud / Delivery</span></div></div></section>
 
-            <p class="eyebrow motion-up" data-es="SOFTWARE ENGINEER · BACKEND / FULL STACK" data-en="SOFTWARE ENGINEER · BACKEND / FULL STACK">SOFTWARE ENGINEER · BACKEND / FULL STACK</p>
-
-          <h1 class="display-title">
-              <span class="title-line motion-title" data-es="Backend como núcleo." data-en="Backend at the core.">Backend como núcleo.</span>
-              <span class="title-line title-accent motion-title" data-es="Productos de punta a punta." data-en="End-to-end products.">Productos de punta a punta.</span>
-            </h1>
-
-            <div class="hero-lower">
-              <p
-                class="hero-lead motion-up"
-                data-es="Soy estudiante avanzado de Ingeniería Informática en UADE y busco mi primera oportunidad como Software Engineer Jr. Construyo productos completos con Java/Spring, sistemas distribuidos y las capas de frontend, datos y delivery que los hacen utilizables."
-                data-en="I am an advanced Computer Engineering student at UADE looking for my first opportunity as a Junior Software Engineer. I build complete products with Java/Spring, distributed systems and the frontend, data and delivery layers that make them usable."
-              >
-                Soy estudiante avanzado de Ingeniería Informática en UADE y busco mi primera oportunidad como Software Engineer Jr. Construyo productos completos con Java/Spring, sistemas distribuidos y las capas de frontend, datos y delivery que los hacen utilizables.
-              </p>
-
-              <div class="hero-actions motion-up">
-                <a class="button button-primary magnetic" href="#featured-work"><span data-es="Explorar trabajo" data-en="Explore work">Explorar trabajo</span><b>↘</b></a>
-                <a class="button button-secondary magnetic" href="https://github.com/EnzoAA004" target="_blank" rel="noreferrer"><span>GitHub</span><b>↗</b></a>
-              </div>
-            </div>
-
-            <div class="recruiter-quick motion-up" aria-label="Accesos rápidos">
-              <span class="quick-label" data-es="ACCESO RÁPIDO" data-en="QUICK ACCESS">ACCESO RÁPIDO</span>
-              <a href="cv-es.html"><span>CV ES</span><b>↗</b></a>
-              <a href="resume-en.html"><span>Resume EN</span><b>↗</b></a>
-              <a href="https://www.linkedin.com/in/enzo-asplanatti" target="_blank" rel="noreferrer"><span>LinkedIn</span><b>↗</b></a>
-              <button type="button" class="quick-copy" id="copyEmailButton" data-copy="enzoandreaasplanatti@gmail.com"><span data-copy-label aria-live="polite" data-es="Copiar email" data-en="Copy email">Copiar email</span><b>＋</b></button>
-            </div>
-
-            <div class="role-rail motion-up" aria-label="Áreas de ingeniería">
-              <span class="rail-label">01—06</span>
-              <div class="role-window">
-                <div class="role-track">
-                  <span>BACKEND ENGINEERING</span>
-                  <span>CLOUD / DELIVERY</span>
-                  <span>FRONTEND SYSTEMS</span>
-                  <span>MOBILE PRODUCTS</span>
-                  <span>DATA / AI</span>
-                  <span>DISTRIBUTED ARCHITECTURE</span>
-                </div>
-              </div>
+    <section class="section thesis-section" id="miral">
+      <div id="featured-work" class="anchor-offset"></div>
+      <div class="container">
+        <div class="section-kicker"><span>01 / <span data-es="PROYECTO PRINCIPAL" data-en="MAIN PROJECT">PROYECTO PRINCIPAL</span></span><span class="section-line"></span><span class="passed"><span class="live-dot"></span><span data-es="TESIS APROBADA" data-en="THESIS PASSED">TESIS APROBADA</span></span></div>
+        <div class="thesis-head"><div><p class="small-overline">MIRAL / 2026</p><h2><span data-es="Tecnología al servicio de" data-en="Technology designed for">Tecnología al servicio de</span><br><em data-es="decisiones más informadas." data-en="better-informed decisions.">decisiones más informadas.</em></h2></div><p data-es="Una plataforma académica de análisis asistido de resonancias magnéticas lumbares, creada junto a Francisco como proyecto final de Ingeniería Informática." data-en="An academic platform for AI-assisted lumbar MRI analysis, co-created with Francisco as our final Computer Engineering project.">Una plataforma académica de análisis asistido de resonancias magnéticas lumbares, creada junto a Francisco como proyecto final de Ingeniería Informática.</p></div>
+        <div class="thesis-layout">
+          <div class="thesis-detail">
+            <div class="project-brand"><span class="brand-mark">M</span><div><strong>MIRAL</strong><small data-es="PLATAFORMA ACADÉMICA DE ANÁLISIS ASISTIDO" data-en="ACADEMIC ASSISTED-ANALYSIS PLATFORM">PLATAFORMA ACADÉMICA DE ANÁLISIS ASISTIDO</small></div></div>
+            <p class="thesis-description" data-es="El sistema integra una experiencia web, servicios de backend y un módulo de inteligencia artificial entrenado durante el proyecto. Organiza estudios, presenta resultados para su evaluación y mantiene la decisión final en manos de una persona revisora." data-en="The system brings together a web application, backend services and an AI module trained during the project. It organizes studies, presents results for evaluation and keeps final decisions in the hands of a human reviewer.">El sistema integra una experiencia web, servicios de backend y un módulo de inteligencia artificial entrenado durante el proyecto. Organiza estudios, presenta resultados para su evaluación y mantiene la decisión final en manos de una persona revisora.</p>
+            <div class="feature-points"><div><span>01</span><strong data-es="Gestión de estudios" data-en="Study management">Gestión de estudios</strong></div><div><span>02</span><strong data-es="Análisis asistido por IA" data-en="AI-assisted analysis">Análisis asistido por IA</strong></div><div><span>03</span><strong data-es="Revisión y trazabilidad" data-en="Review and traceability">Revisión y trazabilidad</strong></div></div>
+            <div class="tech-pills" aria-label="Tecnologías generales"><span>React</span><span>Spring Boot</span><span>Python / IA</span><span>GCP</span></div>
+            <a class="text-link" href="case-miral.html"><span data-es="Explorar el caso visual" data-en="Explore the visual case study">Explorar el caso visual</span><span>↗</span></a>
+            <p class="disclaimer" data-es="Prototipo académico con datos de prueba desidentificados. No es un dispositivo médico ni una herramienta de diagnóstico clínico. Código fuente y modelos no publicados en este portfolio." data-en="Academic prototype using de-identified test data. Not a medical device or clinical diagnostic tool. Source code and models are not published in this portfolio.">Prototipo académico con datos de prueba desidentificados. No es un dispositivo médico ni una herramienta de diagnóstico clínico. Código fuente y modelos no publicados en este portfolio.</p>
+          </div>
+          <div class="thesis-gallery">
+            <div class="gallery-head"><div><span class="gallery-dot"></span><span data-es="RECORRIDO VISUAL DEL PRODUCTO" data-en="PRODUCT VISUAL WALKTHROUGH">RECORRIDO VISUAL DEL PRODUCTO</span></div><span>01 — 03</span></div>
+            <div class="gallery-stage"><img id="miralMainImage" src="assets/miral-worklist.png" alt="Lista de trabajo del sistema MIRAL, con casos académicos" width="1920" height="1080" loading="lazy"><span class="gallery-overlay"><span data-es="Capturas del sistema" data-en="Real interface screenshots">Capturas del sistema</span><span>↗</span></span></div>
+            <div class="gallery-tabs" aria-label="Pantallas de MIRAL">
+              <button class="gallery-tab active" type="button" data-shot="assets/miral-worklist.png" data-shot-alt-es="Lista de estudios y estados de revisión de MIRAL" data-shot-alt-en="MIRAL study worklist and review states" aria-pressed="true"><span>01</span><strong data-es="Lista de trabajo" data-en="Worklist">Lista de trabajo</strong><small data-es="Gestión de casos" data-en="Case management">Gestión de casos</small></button>
+              <button class="gallery-tab" type="button" data-shot="assets/miral-upload.png" data-shot-alt-es="Formulario de carga guiada de resonancia en MIRAL" data-shot-alt-en="MIRAL guided MRI upload interface" aria-pressed="false"><span>02</span><strong data-es="Nuevo análisis" data-en="New analysis">Nuevo análisis</strong><small data-es="Carga guiada" data-en="Guided upload">Carga guiada</small></button>
+              <button class="gallery-tab" type="button" data-shot="assets/miral-review.png" data-shot-alt-es="Revisión humana de un estudio académico en MIRAL" data-shot-alt-en="Human review of an academic study in MIRAL" aria-pressed="false"><span>03</span><strong data-es="Revisión" data-en="Review">Revisión</strong><small data-es="Decisión profesional" data-en="Professional decision">Decisión profesional</small></button>
             </div>
           </div>
-
-          <aside class="hero-system motion-up" aria-label="Mapa de capacidades">
-            <div class="system-frame">
-              <div class="frame-corner top-left"></div><div class="frame-corner top-right"></div>
-              <div class="frame-corner bottom-left"></div><div class="frame-corner bottom-right"></div>
-              <div class="system-caption"><span>SYSTEM / EA-01</span><span>ONLINE</span></div>
-
-              <div class="orbit orbit-one" aria-hidden="true"></div>
-              <div class="orbit orbit-two" aria-hidden="true"></div>
-              <div class="orbit orbit-three" aria-hidden="true"></div>
-              <div class="system-core" data-magnetic-soft>
-                <span class="core-kicker">ENGINEER</span>
-                <strong>EA</strong>
-                <small>END → END</small>
-              </div>
-
-              <div class="cap-node node-backend" data-node="backend"><i></i><strong>Backend</strong><small>Java / Spring</small></div>
-              <div class="cap-node node-cloud" data-node="cloud"><i></i><strong>Cloud</strong><small>Docker / CI / VPS</small></div>
-              <div class="cap-node node-front" data-node="frontend"><i></i><strong>Frontend</strong><small>React / Next</small></div>
-              <div class="cap-node node-mobile" data-node="mobile"><i></i><strong>Mobile</strong><small>React Native</small></div>
-              <div class="cap-node node-data" data-node="data"><i></i><strong>Data / AI</strong><small>Python / FastAPI</small></div>
-
-              <div class="system-pulse pulse-a" aria-hidden="true"></div>
-              <div class="system-pulse pulse-b" aria-hidden="true"></div>
-            </div>
-
-            <div class="terminal-card">
-              <div class="terminal-top"><span></span><span></span><span></span><b>portfolio@enzo</b></div>
-              <code><em>$</em> whoami<br><strong>software-engineer</strong><br><em>$</em> scope --current<br><strong>backend · cloud · frontend · mobile · data</strong></code>
-            </div>
-          </aside>
         </div>
-
-        <div class="container hero-metrics motion-up">
-          <div><span>01</span><strong>47 / 52</strong><small data-es="materias aprobadas" data-en="courses completed">materias aprobadas</small></div>
-          <div><span>02</span><strong>9+</strong><small data-es="casos técnicos" data-en="technical cases">casos técnicos</small></div>
-          <div><span>03</span><strong>B2</strong><small>Cambridge FCE</small></div>
-          <div><span>04</span><strong>E2E</strong><small data-es="producto a deploy" data-en="product to deploy">producto a deploy</small></div>
-        </div>
-
-        <div class="container recruiter-snapshot motion-up" aria-labelledby="snapshot-title">
-          <div class="snapshot-heading">
-            <span class="section-number">01 / BRIEF</span>
-            <h2 id="snapshot-title" data-es="Lectura rápida" data-en="Quick read">Lectura rápida</h2>
-          </div>
-          <div class="snapshot-points">
-            <p><strong data-es="Formación" data-en="Education">Formación</strong><span data-es="Ingeniería Informática · UADE · 47 / 52 materias" data-en="Computer Engineering · UADE · 47 / 52 courses">Ingeniería Informática · UADE · 47 / 52 materias</span></p>
-            <p><strong data-es="Núcleo" data-en="Core">Núcleo</strong><span data-es="Java 17/21 · Spring Boot · APIs · SQL" data-en="Java 17/21 · Spring Boot · APIs · SQL">Java 17/21 · Spring Boot · APIs · SQL</span></p>
-            <p><strong data-es="Alcance" data-en="Range">Alcance</strong><span data-es="Distribuido · frontend · mobile · CI / Docker" data-en="Distributed · frontend · mobile · CI / Docker">Distribuido · frontend · mobile · CI / Docker</span></p>
-          </div>
-        </div>
-
-        <div class="scroll-cue" aria-hidden="true"><span>SCROLL</span><i></i></div>
-      </section>
-
-      <div class="domain-marquee" aria-hidden="true">
-        <div class="marquee-track">
-          <span>BACKEND</span><i>✦</i><span>CLOUD</span><i>✦</i><span>FRONTEND</span><i>✦</i><span>MOBILE</span><i>✦</i><span>DATA / AI</span><i>✦</i><span>DISTRIBUTED SYSTEMS</span><i>✦</i><span>DEVOPS</span><i>✦</i>
-          <span>BACKEND</span><i>✦</i><span>CLOUD</span><i>✦</i><span>FRONTEND</span><i>✦</i><span>MOBILE</span><i>✦</i><span>DATA / AI</span><i>✦</i><span>DISTRIBUTED SYSTEMS</span><i>✦</i><span>DEVOPS</span><i>✦</i>
-        </div>
+        <div class="thesis-foot"><div><span class="foot-number">9<span>/10</span></span><span data-es="CALIFICACIÓN DE TESIS" data-en="THESIS GRADE">CALIFICACIÓN DE TESIS</span></div><div><span class="foot-number">03</span><span data-es="CAPAS PRINCIPALES: WEB, BACKEND E IA" data-en="MAIN LAYERS: WEB, BACKEND & AI">CAPAS PRINCIPALES: WEB, BACKEND E IA</span></div><div><span class="foot-number">02</span><span data-es="AUTORES: ENZO Y FRANCISCO" data-en="AUTHORS: ENZO & FRANCISCO">AUTORES: ENZO Y FRANCISCO</span></div></div>
       </div>
+    </section>
 
-      <section class="section featured-section" id="featured-work" aria-labelledby="featured-title">
-        <div class="container">
-          <div class="section-heading featured-heading reveal">
-            <div>
-              <p class="section-number">02</p>
-              <h2 id="featured-title" data-es="Tres sistemas para empezar." data-en="Three systems to start with.">Tres sistemas para empezar.</h2>
-            </div>
-            <p data-es="Una muestra corta de cómo trabajo: producto, arquitectura y delivery con evidencia concreta." data-en="A short sample of how I work: product, architecture and delivery backed by concrete evidence.">Una muestra corta de cómo trabajo: producto, arquitectura y delivery con evidencia concreta.</p>
-          </div>
-
-          <div class="featured-grid">
-            <a class="featured-card reveal" href="case-saxo.html">
-              <span class="featured-card-index">01 / PRODUCT + AI</span>
-              <h3>InstrumentalSW / Saxo</h3>
-              <p data-es="Transcripción musical asistida: Next.js, Spring Boot y FastAPI con revisión humana y artefactos verificables." data-en="Assisted music transcription: Next.js, Spring Boot and FastAPI with human review and verifiable artifacts.">Transcripción musical asistida: Next.js, Spring Boot y FastAPI con revisión humana y artefactos verificables.</p>
-              <span class="featured-card-meta">JAVA 21 · TYPESCRIPT · PYTHON <b>↗</b></span>
-            </a>
-            <a class="featured-card reveal" href="case-amenities.html">
-              <span class="featured-card-index">02 / CLOUD DELIVERY</span>
-              <h3 data-es="Residential Amenities Platform" data-en="Residential Amenities Platform">Residential Amenities Platform</h3>
-              <p data-es="Reservas, pagos y administración con .NET, Angular/Ionic, PostgreSQL, Azure, Terraform y CI/CD." data-en="Reservations, payments and administration with .NET, Angular/Ionic, PostgreSQL, Azure, Terraform and CI/CD.">Reservas, pagos y administración con .NET, Angular/Ionic, PostgreSQL, Azure, Terraform y CI/CD.</p>
-              <span class="featured-card-meta">AZURE · TERRAFORM · GITHUB ACTIONS <b>↗</b></span>
-            </a>
-            <a class="featured-card reveal" href="case-cloud-native.html">
-              <span class="featured-card-index">03 / DISTRIBUTED SYSTEMS</span>
-              <h3>Spring Cloud Microservices Lab</h3>
-              <p data-es="Laboratorio de microservicios operables con discovery, gateway, brokers intercambiables, tracing y logs." data-en="Operable microservices lab with discovery, gateway, interchangeable brokers, tracing and logs.">Laboratorio de microservicios operables con discovery, gateway, brokers intercambiables, tracing y logs.</p>
-              <span class="featured-card-meta">SPRING CLOUD · KAFKA · RABBITMQ <b>↗</b></span>
-            </a>
-          </div>
-
-          <a class="featured-more" href="#projects"><span data-es="Ver el índice completo de proyectos" data-en="View the full project index">Ver el índice completo de proyectos</span><b>↓</b></a>
+    <section class="section selected-section" id="projects">
+      <div class="container">
+        <div class="section-kicker"><span>02 / <span data-es="TRABAJO SELECCIONADO" data-en="SELECTED WORK">TRABAJO SELECCIONADO</span></span><span class="section-line"></span><span>2025 — 2026</span></div>
+        <div class="heading-row"><h2 data-es="Más proyectos.<br>Una misma forma de construir." data-en="More projects.<br>One engineering mindset.">Más proyectos.<br>Una misma forma de construir.</h2><p data-es="Una selección breve de productos donde trabajé con backend, interfaces, integración y despliegue. Los detalles técnicos quedan en segundo plano." data-en="A brief selection of products involving backend, interfaces, integration and deployment. Technical details take a back seat.">Una selección breve de productos donde trabajé con backend, interfaces, integración y despliegue. Los detalles técnicos quedan en segundo plano.</p></div>
+        <div class="work-grid">
+          <article class="work-card work-saxo"><div class="work-card-meta"><span>01 / AI + PRODUCT</span><span>↗</span></div><div class="work-art art-music" aria-hidden="true"><div class="music-disc"><span>♫</span></div><div class="music-lines"><i></i><i></i><i></i><i></i><i></i></div><span class="art-chip">WAVE → SCORE</span></div><div class="work-text"><p class="work-type" data-es="PRODUCTO EN DESARROLLO" data-en="IN DEVELOPMENT">PRODUCTO EN DESARROLLO</p><h3>InstrumentalSW / Saxo</h3><p data-es="Una experiencia digital para convertir audio musical en una partitura revisable con apoyo de IA." data-en="A digital experience to turn musical audio into an editable score with AI assistance.">Una experiencia digital para convertir audio musical en una partitura revisable con apoyo de IA.</p><a class="card-link" href="case-saxo.html"><span data-es="Ver proyecto" data-en="View project">Ver proyecto</span> ↗</a></div></article>
+          <article class="work-card work-flower"><div class="work-card-meta"><span>02 / COMMERCE</span><span>●</span></div><div class="work-art art-flower" aria-hidden="true"><div class="flower-shape">✳</div><div class="order-card"><span>ORDER #021</span><b>✓</b><i></i><i></i></div><span class="art-chip">BUSINESS / OPERATIONS</span></div><div class="work-text"><p class="work-type" data-es="SOLUCIÓN APLICADA" data-en="APPLIED SOLUTION">SOLUCIÓN APLICADA</p><h3>Florería Carlitos</h3><p data-es="E-commerce y operación interna conectados: ventas, stock, envíos y pagos en un mismo ecosistema." data-en="Connected e-commerce and internal operations: sales, inventory, shipping and payments in one ecosystem.">E-commerce y operación interna conectados: ventas, stock, envíos y pagos en un mismo ecosistema.</p><span class="card-privacy" data-es="Código de trabajo privado" data-en="Private project code">Código de trabajo privado</span></div></article>
+          <article class="work-card work-amenities"><div class="work-card-meta"><span>03 / CLOUD + DELIVERY</span><span>↗</span></div><div class="work-art art-amenities" aria-hidden="true"><div class="calendar-art"><span>MAY</span><div><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div><span class="art-chip">BOOK · MANAGE · SCALE</span></div><div class="work-text"><p class="work-type" data-es="PLATAFORMA WEB" data-en="WEB PLATFORM">PLATAFORMA WEB</p><h3>Residential Amenities</h3><p data-es="Reservas de espacios comunes, pagos y gestión administrativa con una experiencia web integral." data-en="Shared-amenity bookings, payments and administration in a unified web experience.">Reservas de espacios comunes, pagos y gestión administrativa con una experiencia web integral.</p><a class="card-link" href="case-amenities.html"><span data-es="Ver proyecto" data-en="View project">Ver proyecto</span> ↗</a></div></article>
         </div>
-      </section>
+        <p class="work-note" data-es="También trabajé en aplicaciones mobile, sistemas distribuidos y análisis de datos. Podés encontrar más desarrollos en mi GitHub." data-en="I've also worked on mobile apps, distributed systems and data analysis. More projects are available on my GitHub.">También trabajé en aplicaciones mobile, sistemas distribuidos y análisis de datos. Podés encontrar más desarrollos en mi GitHub. <a href="https://github.com/EnzoAA004" target="_blank" rel="noopener noreferrer">GitHub ↗</a></p>
+      </div>
+    </section>
 
+    <section class="section skills-section" id="capabilities">
+      <div id="engineering-index" class="anchor-offset"></div>
+      <div class="container"><div class="section-kicker"><span>03 / <span data-es="LO QUE HAGO" data-en="WHAT I DO">LO QUE HAGO</span></span><span class="section-line"></span><span>SKILLS</span></div><div class="skills-grid"><div class="skills-intro"><h2 data-es="Ideas, código<br>y ejecución." data-en="Ideas, code<br>and delivery.">Ideas, código<br>y ejecución.</h2><p data-es="Me gusta trabajar de punta a punta, sin perder el foco en la calidad del backend y la utilidad del producto." data-en="I enjoy building end-to-end, without losing focus on backend quality and product value.">Me gusta trabajar de punta a punta, sin perder el foco en la calidad del backend y la utilidad del producto.</p></div><div class="skill-items"><div><span class="skill-icon">↗</span><h3>Backend &amp; APIs</h3><p>Java · Spring Boot · SQL · Security</p></div><div><span class="skill-icon">□</span><h3>Full Stack</h3><p>React · TypeScript · Web &amp; Mobile</p></div><div><span class="skill-icon">✳</span><h3>Data &amp; AI</h3><p>Python · Machine Learning · Integration</p></div><div><span class="skill-icon">☁</span><h3>Cloud &amp; Delivery</h3><p>GCP · Docker · Deployments · Quality</p></div></div></div></div>
+    </section>
 
-      <section class="section capabilities-section" id="capabilities">
-        <div class="container">
-          <div class="section-heading capabilities-heading reveal">
-            <div>
-              <p class="section-number">03</p>
-              <h2 data-es="Un perfil, varias capas." data-en="One profile, multiple layers.">Un perfil, varias capas.</h2>
-            </div>
-            <p data-es="No presento tecnologías como una lista aislada. Cada área está respaldada por proyectos donde tuve que diseñar, integrar, desplegar o hacer que distintas piezas funcionaran juntas." data-en="I don't present technologies as an isolated checklist. Each area is backed by projects where I had to design, integrate, deploy or make different pieces work together.">No presento tecnologías como una lista aislada. Cada área está respaldada por proyectos donde tuve que diseñar, integrar, desplegar o hacer que distintas piezas funcionaran juntas.</p>
-          </div>
+    <section class="section about-section" id="about"><div class="container about-grid"><div class="about-label"><span>04 / <span data-es="SOBRE MÍ" data-en="ABOUT">SOBRE MÍ</span></span><span class="about-asterisk" aria-hidden="true">✳</span></div><div class="about-story"><h2 data-es="Me interesa construir<br><em>más que escribir código.</em>" data-en="I care about building<br><em>more than writing code.</em>">Me interesa construir<br><em>más que escribir código.</em></h2><p data-es="Mi recorrido combina Ingeniería Informática en UADE, productos académicos y proyectos aplicados. La tesis MIRAL, aprobada con 9/10 en diciembre de 2026, reúne lo que más disfruto: desarrollar una solución completa junto a un equipo y convertir conocimiento técnico en algo visible y útil." data-en="My background combines Computer Engineering at UADE, academic products and applied projects. Our MIRAL thesis, passed with 9/10 in December 2026, brings together what I enjoy most: building a complete solution with a teammate and turning technical knowledge into something useful and tangible.">Mi recorrido combina Ingeniería Informática en UADE, productos académicos y proyectos aplicados. La tesis MIRAL, aprobada con 9/10 en diciembre de 2026, reúne lo que más disfruto: desarrollar una solución completa junto a un equipo y convertir conocimiento técnico en algo visible y útil.</p><div class="about-tags"><span>UADE / BUENOS AIRES</span><span data-es="TESIS APROBADA · TÍTULO PENDIENTE" data-en="THESIS PASSED · DEGREE PENDING">TESIS APROBADA · TÍTULO PENDIENTE</span><span>ENGLISH B2 / FCE</span></div></div></div></section>
 
-          <div class="capabilities-board">
-            <article class="capability capability-main reveal" data-capability="backend">
-              <span class="cap-index">01 / CORE</span>
-              <div>
-                <h3>Backend Engineering</h3>
-                <p data-es="Mi núcleo técnico: APIs, dominio, persistencia, seguridad, integraciones y lógica de negocio con Java/Spring." data-en="My technical core: APIs, domain logic, persistence, security, integrations and business logic with Java/Spring.">Mi núcleo técnico: APIs, dominio, persistencia, seguridad, integraciones y lógica de negocio con Java/Spring.</p>
-              </div>
-              <div class="cap-tech"><span>Java 17/21</span><span>Spring Boot</span><span>Security</span><span>JPA</span><span>REST</span></div>
-              <div class="cap-signal"><i></i><i></i><i></i><i></i><i></i></div>
-            </article>
-
-            <article class="capability reveal" data-capability="distributed">
-              <span class="cap-index">02</span><h3>Distributed Systems</h3>
-              <p data-es="Eventos, desacoplamiento y comunicación entre servicios con Kafka, WebSocket, middleware y contratos." data-en="Events, decoupling and service communication with Kafka, WebSocket, middleware and contracts.">Eventos, desacoplamiento y comunicación entre servicios con Kafka, WebSocket, middleware y contratos.</p>
-              <div class="cap-tech"><span>Kafka</span><span>WebSocket</span><span>Keycloak</span></div>
-            </article>
-
-            <article class="capability reveal" data-capability="cloud">
-              <span class="cap-index">03</span><h3>Cloud & Delivery</h3>
-              <p data-es="Contenedores, CI, despliegues, VPS y servicios administrados. Construyo pensando también en cómo el software llega a producción." data-en="Containers, CI, deployments, VPS and managed services. I build while thinking about how software reaches production.">Contenedores, CI, despliegues, VPS y servicios administrados. Construyo pensando también en cómo el software llega a producción.</p>
-              <div class="cap-tech"><span>Docker</span><span>CI/CD</span><span>Render</span><span>Hostinger VPS</span><span>Aiven</span></div>
-            </article>
-
-            <article class="capability reveal" data-capability="frontend">
-              <span class="cap-index">04</span><h3>Frontend Systems</h3>
-              <p data-es="Interfaces web tipadas y responsive para convertir lógica compleja en experiencias utilizables." data-en="Typed responsive web interfaces that turn complex logic into usable experiences.">Interfaces web tipadas y responsive para convertir lógica compleja en experiencias utilizables.</p>
-              <div class="cap-tech"><span>TypeScript</span><span>React</span><span>Next.js</span><span>Tailwind</span></div>
-            </article>
-
-            <article class="capability reveal" data-capability="mobile">
-              <span class="cap-index">05</span><h3>Mobile Products</h3>
-              <p data-es="Flujos completos en React Native/Expo conectados a backends REST, autenticación y estado global." data-en="Complete React Native/Expo flows connected to REST backends, authentication and global state.">Flujos completos en React Native/Expo conectados a backends REST, autenticación y estado global.</p>
-              <div class="cap-tech"><span>React Native</span><span>Expo</span><span>Redux Toolkit</span></div>
-            </article>
-
-            <article class="capability reveal" data-capability="data">
-              <span class="cap-index">06</span><h3>Data & AI</h3>
-              <p data-es="Python para análisis, pipelines y servicios de IA; desde modelos clásicos hasta módulos FastAPI integrados a producto." data-en="Python for analysis, pipelines and AI services; from classical models to FastAPI modules integrated into products.">Python para análisis, pipelines y servicios de IA; desde modelos clásicos hasta módulos FastAPI integrados a producto.</p>
-              <div class="cap-tech"><span>Python</span><span>FastAPI</span><span>Pandas</span><span>scikit-learn</span></div>
-            </article>
-          </div>
-        </div>
-      </section>
-
-
-      <section class="section engineering-index-section" id="engineering-index">
-        <div class="container">
-          <div class="section-heading engineering-index-heading reveal">
-            <div>
-              <p class="section-number">04</p>
-              <h2 data-es="Engineering Index." data-en="Engineering Index.">Engineering Index.</h2>
-            </div>
-            <p data-es="Un mapa verificable de qué sé hacer y dónde lo demuestro. No es una lista de keywords: cada área conecta tecnologías con proyectos, decisiones y evidencia concreta." data-en="A verifiable map of what I can do and where I demonstrate it. This is not a keyword list: every area connects technologies with projects, decisions and concrete evidence.">Un mapa verificable de qué sé hacer y dónde lo demuestro. No es una lista de keywords: cada área conecta tecnologías con proyectos, decisiones y evidencia concreta.</p>
-          </div>
-
-          <div class="engineering-index-shell reveal">
-            <div class="engineering-tabs" role="tablist" aria-label="Engineering domains">
-              <button class="engineering-tab is-active" type="button" role="tab" aria-selected="true" aria-controls="eng-backend" id="tab-backend" data-engineering-tab="backend"><span>01</span><strong>Backend</strong><small>APIs · domain · persistence</small></button>
-              <button class="engineering-tab" type="button" role="tab" aria-selected="false" aria-controls="eng-distributed" id="tab-distributed" data-engineering-tab="distributed"><span>02</span><strong>Distributed</strong><small>events · realtime · messaging</small></button>
-              <button class="engineering-tab" type="button" role="tab" aria-selected="false" aria-controls="eng-cloud" id="tab-cloud" data-engineering-tab="cloud"><span>03</span><strong>Cloud / Delivery</strong><small>containers · CI · runtime</small></button>
-              <button class="engineering-tab" type="button" role="tab" aria-selected="false" aria-controls="eng-frontend" id="tab-frontend" data-engineering-tab="frontend"><span>04</span><strong>Frontend</strong><small>web · typed UI · product</small></button>
-              <button class="engineering-tab" type="button" role="tab" aria-selected="false" aria-controls="eng-mobile" id="tab-mobile" data-engineering-tab="mobile"><span>05</span><strong>Mobile</strong><small>Expo · Ionic · app flows</small></button>
-              <button class="engineering-tab" type="button" role="tab" aria-selected="false" aria-controls="eng-data" id="tab-data" data-engineering-tab="data"><span>06</span><strong>Data / AI</strong><small>Python · ML · processing</small></button>
-              <button class="engineering-tab" type="button" role="tab" aria-selected="false" aria-controls="eng-quality" id="tab-quality" data-engineering-tab="quality"><span>07</span><strong>Quality</strong><small>tests · contracts · CI</small></button>
-              <button class="engineering-tab" type="button" role="tab" aria-selected="false" aria-controls="eng-product" id="tab-product" data-engineering-tab="product"><span>08</span><strong>Product</strong><small>payments · QR · operations</small></button>
-            </div>
-
-            <div class="engineering-panels">
-              <article class="engineering-panel is-active" id="eng-backend" role="tabpanel" aria-labelledby="tab-backend" data-engineering-panel="backend">
-                <div class="engineering-panel-head"><span>CORE / 01</span><strong>Backend Engineering</strong><em data-es="Mi especialidad principal." data-en="My primary specialty.">Mi especialidad principal.</em></div>
-                <p data-es="Diseño APIs y lógica de negocio con límites explícitos entre dominio, persistencia, seguridad e integraciones. Java/Spring sigue siendo mi base principal, pero también construyo backend con .NET y servicios Python." data-en="I design APIs and business logic with explicit boundaries between domain, persistence, security and integrations. Java/Spring remains my primary base, while I also build backend with .NET and Python services.">Diseño APIs y lógica de negocio con límites explícitos entre dominio, persistencia, seguridad e integraciones. Java/Spring sigue siendo mi base principal, pero también construyo backend con .NET y servicios Python.</p>
-                <div class="engineering-proof">
-                  <div><span>JAVA / SPRING</span><strong>Saxo · UniCamart · SubastAR · Florería</strong></div>
-                  <div><span>.NET</span><strong>Residential Amenities Platform</strong></div>
-                  <div><span>PYTHON API</span><strong>FastAPI processing service · Saxo</strong></div>
-                </div>
-                <div class="engineering-tech"><span>Java 17/21</span><span>Spring Boot</span><span>ASP.NET Core</span><span>FastAPI</span><span>JPA</span><span>PostgreSQL</span><span>MySQL</span><span>SQL Server</span></div>
-                <div class="engineering-actions"><a href="case-saxo.html">Saxo case study ↗</a><a href="case-amenities.html">Amenities case study ↗</a><button type="button" data-project-filter-jump="backend"><span data-es="Filtrar proyectos Backend" data-en="Filter Backend projects">Filtrar proyectos Backend</span> ↓</button></div>
-              </article>
-
-              <article class="engineering-panel" id="eng-distributed" role="tabpanel" aria-labelledby="tab-distributed" data-engineering-panel="distributed">
-                <div class="engineering-panel-head"><span>SYSTEMS / 02</span><strong>Distributed Systems</strong><em data-es="Mensajería con propósito." data-en="Messaging with purpose.">Mensajería con propósito.</em></div>
-                <p data-es="Trabajo con eventos y comunicación distribuida cuando resuelven desacoplamiento, realtime u ownership entre servicios. El portfolio incluye Kafka, RabbitMQ, WebSocket, middleware, discovery y gateway." data-en="I use events and distributed communication when they solve decoupling, realtime or ownership between services. The portfolio includes Kafka, RabbitMQ, WebSocket, middleware, discovery and gateway.">Trabajo con eventos y comunicación distribuida cuando resuelven desacoplamiento, realtime u ownership entre servicios. El portfolio incluye Kafka, RabbitMQ, WebSocket, middleware, discovery y gateway.</p>
-                <div class="engineering-proof">
-                  <div><span>EVENTS</span><strong>Kafka · UniCamart / Florería</strong></div>
-                  <div><span>REALTIME</span><strong>WebSocket · SubastAR</strong></div>
-                  <div><span>LAB</span><strong>RabbitMQ ↔ Kafka · Spring Cloud</strong></div>
-                </div>
-                <div class="engineering-tech"><span>Kafka</span><span>RabbitMQ</span><span>WebSocket</span><span>Eureka</span><span>API Gateway</span><span>event-driven</span></div>
-                <div class="engineering-actions"><a href="case-cloud-native.html">Cloud-native case ↗</a><button type="button" data-project-filter-jump="distributed"><span data-es="Ver sistemas distribuidos" data-en="View distributed systems">Ver sistemas distribuidos</span> ↓</button></div>
-              </article>
-
-              <article class="engineering-panel" id="eng-cloud" role="tabpanel" aria-labelledby="tab-cloud" data-engineering-panel="cloud">
-                <div class="engineering-panel-head"><span>DELIVERY / 03</span><strong>Cloud & Delivery</strong><em data-es="Construir también implica operar." data-en="Building also means operating.">Construir también implica operar.</em></div>
-                <p data-es="Residential Amenities ya tiene staging real en Azure: infraestructura aplicada con Terraform, Container Apps para web y API, PostgreSQL privado, Blob Storage, ACR, identidad administrada y federación OIDC desde GitHub Actions. El pipeline construye y publica imágenes, despliega revisiones y cierra con smoke checks HTTP sobre el cliente y la API." data-en="Residential Amenities now has a real Azure staging environment: Terraform-applied infrastructure, Container Apps for web and API, private PostgreSQL, Blob Storage, ACR, managed identity and GitHub Actions OIDC federation. The pipeline builds and pushes images, deploys revisions and finishes with HTTP smoke checks across the client and API.">Residential Amenities ya tiene staging real en Azure: infraestructura aplicada con Terraform, Container Apps para web y API, PostgreSQL privado, Blob Storage, ACR, identidad administrada y federación OIDC desde GitHub Actions. El pipeline construye y publica imágenes, despliega revisiones y cierra con smoke checks HTTP sobre el cliente y la API.</p>
-                <div class="engineering-proof">
-                  <div><span>DELIVERY</span><strong>Docker · GitHub Actions · OIDC workflow</strong></div>
-                  <div><span>AZURE IAC</span><strong>Container Apps · PostgreSQL · Blob · ACR · Terraform</strong></div>
-                  <div><span>ACCESS</span><strong>Federated OIDC · RG-scoped RBAC · Managed Identity</strong></div>
-                </div>
-                <div class="engineering-tech"><span>Docker</span><span>GitHub Actions</span><span>Terraform</span><span>Azure Container Apps</span><span>Azure PostgreSQL</span><span>Blob Storage</span><span>Managed Identity</span><span>Spring Cloud</span></div>
-                <div class="engineering-actions"><a href="case-cloud-native.html">Runtime evidence ↗</a><a href="case-amenities.html">Azure deployment ↗</a><a href="https://resamen-staging-web.lemonsea-e25fd13d.canadacentral.azurecontainerapps.io" target="_blank" rel="noreferrer">Live staging ↗</a><button type="button" data-project-filter-jump="cloud"><span data-es="Filtrar Cloud / DevOps" data-en="Filter Cloud / DevOps">Filtrar Cloud / DevOps</span> ↓</button></div>
-              </article>
-
-              <article class="engineering-panel" id="eng-frontend" role="tabpanel" aria-labelledby="tab-frontend" data-engineering-panel="frontend">
-                <div class="engineering-panel-head"><span>EXPERIENCE / 04</span><strong>Frontend Systems</strong><em data-es="UI conectada al dominio." data-en="UI connected to the domain.">UI conectada al dominio.</em></div>
-                <p data-es="Construyo interfaces tipadas y responsive que hacen visible la lógica del sistema: revisión asistida, flujos administrativos, QR, disponibilidad, inventario y experiencias de producto." data-en="I build typed responsive interfaces that make system logic visible: assisted review, administration flows, QR, availability, inventory and product experiences.">Construyo interfaces tipadas y responsive que hacen visible la lógica del sistema: revisión asistida, flujos administrativos, QR, disponibilidad, inventario y experiencias de producto.</p>
-                <div class="engineering-proof">
-                  <div><span>NEXT.JS</span><strong>Saxo · EcoLoop</strong></div>
-                  <div><span>REACT</span><strong>UniCamart</strong></div>
-                  <div><span>ANGULAR / IONIC</span><strong>Residential Amenities</strong></div>
-                </div>
-                <div class="engineering-tech"><span>TypeScript</span><span>React</span><span>Next.js</span><span>Angular</span><span>Ionic</span><span>Tailwind</span></div>
-                <div class="engineering-actions"><a href="case-saxo.html#evidence">Saxo UI evidence ↗</a><a href="case-amenities.html#evidence">Amenities UI evidence ↗</a><button type="button" data-project-filter-jump="frontend"><span data-es="Filtrar Frontend" data-en="Filter Frontend">Filtrar Frontend</span> ↓</button></div>
-              </article>
-
-              <article class="engineering-panel" id="eng-mobile" role="tabpanel" aria-labelledby="tab-mobile" data-engineering-panel="mobile">
-                <div class="engineering-panel-head"><span>MOBILE / 05</span><strong>Mobile Products</strong><em data-es="Flujos completos, no demos aisladas." data-en="Complete flows, not isolated demos.">Flujos completos, no demos aisladas.</em></div>
-                <p data-es="Trabajé con aplicaciones conectadas a backends reales: autenticación, navegación, estado global, turnos, subastas y experiencia híbrida con Ionic." data-en="I have worked on apps connected to real backends: authentication, navigation, global state, appointments, auctions and hybrid experiences with Ionic.">Trabajé con aplicaciones conectadas a backends reales: autenticación, navegación, estado global, turnos, subastas y experiencia híbrida con Ionic.</p>
-                <div class="engineering-proof">
-                  <div><span>REACT NATIVE</span><strong>SubastAR · ViMa</strong></div>
-                  <div><span>EXPO</span><strong>Navigation · auth · product flows</strong></div>
-                  <div><span>IONIC</span><strong>Residential Amenities</strong></div>
-                </div>
-                <div class="engineering-tech"><span>React Native</span><span>Expo</span><span>Redux Toolkit</span><span>Ionic</span><span>REST</span></div>
-                <div class="engineering-actions"><button type="button" data-project-filter-jump="mobile"><span data-es="Filtrar Mobile" data-en="Filter Mobile">Filtrar Mobile</span> ↓</button></div>
-              </article>
-
-              <article class="engineering-panel" id="eng-data" role="tabpanel" aria-labelledby="tab-data" data-engineering-panel="data">
-                <div class="engineering-panel-head"><span>DATA / 06</span><strong>Data & AI</strong><em data-es="Modelos integrados a producto." data-en="Models integrated into products.">Modelos integrados a producto.</em></div>
-                <p data-es="Uso Python tanto para análisis como para servicios de procesamiento. La evidencia va desde clustering/regresión y Streamlit hasta un pipeline de audio con FastAPI, revisión humana y artefactos versionados." data-en="I use Python for both analysis and processing services. Evidence ranges from clustering/regression and Streamlit to an audio pipeline with FastAPI, human review and versioned artifacts.">Uso Python tanto para análisis como para servicios de procesamiento. La evidencia va desde clustering/regresión y Streamlit hasta un pipeline de audio con FastAPI, revisión humana y artefactos versionados.</p>
-                <div class="engineering-proof">
-                  <div><span>AI SERVICE</span><strong>Saxo · FastAPI processing</strong></div>
-                  <div><span>DATA SCIENCE</span><strong>KMeans · regression · provincial data</strong></div>
-                  <div><span>PRODUCT</span><strong>Human-in-the-loop review</strong></div>
-                </div>
-                <div class="engineering-tech"><span>Python</span><span>FastAPI</span><span>Pandas</span><span>scikit-learn</span><span>Streamlit</span></div>
-                <div class="engineering-actions"><a href="case-saxo.html">Saxo case study ↗</a><a href="https://github.com/EnzoAA004/CienciaDeDatosTPO-Grupo03" target="_blank" rel="noreferrer">Data Science repo ↗</a><button type="button" data-project-filter-jump="data"><span data-es="Filtrar Data / AI" data-en="Filter Data / AI">Filtrar Data / AI</span> ↓</button></div>
-              </article>
-
-              <article class="engineering-panel" id="eng-quality" role="tabpanel" aria-labelledby="tab-quality" data-engineering-panel="quality">
-                <div class="engineering-panel-head"><span>QUALITY / 07</span><strong>Quality Engineering</strong><em data-es="Decisiones verificables." data-en="Verifiable decisions.">Decisiones verificables.</em></div>
-                <p data-es="En mis proyectos recientes la calidad no queda para el final: tests, typing, linting, contratos, CI y coverage gates forman parte del flujo de trabajo." data-en="In my recent projects, quality is not left for the end: tests, typing, linting, contracts, CI and coverage gates are part of the workflow.">En mis proyectos recientes la calidad no queda para el final: tests, typing, linting, contratos, CI y coverage gates forman parte del flujo de trabajo.</p>
-                <div class="engineering-proof">
-                  <div><span>COVERAGE</span><strong>≥90% gates · Saxo AI / frontend</strong></div>
-                  <div><span>STATIC QUALITY</span><strong>mypy · Ruff · TypeScript</strong></div>
-                  <div><span>CI</span><strong>GitHub Actions · Amenities</strong></div>
-                </div>
-                <div class="engineering-tech"><span>pytest</span><span>mypy</span><span>Ruff</span><span>TDD</span><span>coverage</span><span>GitHub Actions</span><span>contracts</span></div>
-                <div class="engineering-actions"><a href="case-saxo.html#decisions">Saxo engineering decisions ↗</a><a href="case-amenities.html#delivery">Amenities delivery ↗</a></div>
-              </article>
-
-              <article class="engineering-panel" id="eng-product" role="tabpanel" aria-labelledby="tab-product" data-engineering-panel="product">
-                <div class="engineering-panel-head"><span>PRODUCT / 08</span><strong>Product Engineering</strong><em data-es="Tecnología conectada a reglas reales." data-en="Technology connected to real rules.">Tecnología conectada a reglas reales.</em></div>
-                <p data-es="Me interesa construir software con comportamiento de producto: pagos, pricing, reservas, auditoría, QR, revisión humana y flujos administrativos, no únicamente endpoints y pantallas aisladas." data-en="I like building software with product behavior: payments, pricing, reservations, auditability, QR, human review and administrative flows, not just isolated endpoints and screens.">Me interesa construir software con comportamiento de producto: pagos, pricing, reservas, auditoría, QR, revisión humana y flujos administrativos, no únicamente endpoints y pantallas aisladas.</p>
-                <div class="engineering-proof">
-                  <div><span>PAYMENTS</span><strong>Mercado Pago · Amenities / Florería</strong></div>
-                  <div><span>OPERATIONS</span><strong>Admin · audit · reservations · inventory</strong></div>
-                  <div><span>INTERACTION</span><strong>QR · realtime · human review</strong></div>
-                </div>
-                <div class="engineering-tech"><span>Mercado Pago</span><span>pricing</span><span>audit trail</span><span>QR</span><span>admin flows</span><span>human-in-the-loop</span></div>
-                <div class="engineering-actions"><a href="case-amenities.html">Amenities product case ↗</a><a href="case-saxo.html">Saxo product case ↗</a></div>
-              </article>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section class="section projects-section" id="projects">
-        <div class="container">
-          <div class="section-heading reveal">
-            <div>
-              <p class="section-number">05</p>
-              <h2 data-es="Sistemas seleccionados." data-en="Selected systems.">Sistemas seleccionados.</h2>
-            </div>
-            <p
-              data-es="Priorizo proyectos que muestran amplitud real: arquitectura, producto, frontend, backend, datos, seguridad, observabilidad y delivery. Cada caso distingue lo implementado de lo que todavía está en roadmap."
-              data-en="I prioritize work that shows real range: architecture, product, frontend, backend, data, security, observability and delivery. Each case separates what is implemented from what remains on the roadmap."
-            >
-              Priorizo proyectos que muestran amplitud real: arquitectura, producto, frontend, backend, datos, seguridad, observabilidad y delivery. Cada caso distingue lo implementado de lo que todavía está en roadmap.
-            </p>
-          </div>
-
-          <div class="project-filter-bar reveal" aria-label="Filtrar proyectos">
-            <span class="filter-label" data-es="VER POR ÁREA" data-en="VIEW BY AREA">VER POR ÁREA</span>
-            <div class="project-filters" role="group" aria-label="Project filters">
-              <button class="project-filter is-active" type="button" data-filter="all" data-es="Todos" data-en="All">Todos</button>
-              <button class="project-filter" type="button" data-filter="backend">Backend</button>
-              <button class="project-filter" type="button" data-filter="cloud">Cloud / DevOps</button>
-              <button class="project-filter" type="button" data-filter="distributed">Distributed</button>
-              <button class="project-filter" type="button" data-filter="frontend">Frontend</button>
-              <button class="project-filter" type="button" data-filter="mobile">Mobile</button>
-              <button class="project-filter" type="button" data-filter="data">Data / AI</button>
-            </div>
-          </div>
-
-          <div class="featured-systems">
-            <article class="system-case system-case-saxo reveal" data-project-domains="backend frontend data" data-href="case-saxo.html" data-cursor="EXPLORE">
-              <div class="system-case-top">
-                <div class="system-case-id"><span>CASE 01</span><i></i><span data-es="PRODUCTO EN DESARROLLO" data-en="PRODUCT IN DEVELOPMENT">PRODUCTO EN DESARROLLO</span></div>
-                <div class="system-case-year">2026</div>
-              </div>
-              <div class="system-case-grid">
-                <div class="system-case-copy">
-                  <p class="project-kicker">InstrumentalSW / Saxo</p>
-                  <h3 data-es="Audio → partitura revisable, con una arquitectura que separa producto e IA." data-en="Audio → reviewable score, with an architecture that separates product and AI.">Audio → partitura revisable, con una arquitectura que separa producto e IA.</h3>
-                  <p data-es="Una plataforma de transcripción asistida para saxofón con Next.js en la experiencia, Spring Boot como API de producto y FastAPI como servicio interno de procesamiento. El diseño prioriza contratos versionados, revisión humana, artefactos verificables y límites explícitos entre capas." data-en="An assisted saxophone transcription platform with Next.js for the experience, Spring Boot as the product API and FastAPI as the internal processing service. The design prioritizes versioned contracts, human review, verifiable artifacts and explicit layer boundaries.">Una plataforma de transcripción asistida para saxofón con Next.js en la experiencia, Spring Boot como API de producto y FastAPI como servicio interno de procesamiento. El diseño prioriza contratos versionados, revisión humana, artefactos verificables y límites explícitos entre capas.</p>
-
-                  <div class="case-proof-grid">
-                    <div><strong>≥90%</strong><span data-es="quality gates de cobertura" data-en="coverage quality gates">quality gates de cobertura</span></div>
-                    <div><strong>3</strong><span data-es="capas de producto" data-en="product layers">capas de producto</span></div>
-                    <div><strong>SHA-256</strong><span data-es="integridad de artefactos" data-en="artifact integrity">integridad de artefactos</span></div>
-                  </div>
-
-                  <div class="tech-row"><span>Next.js</span><span>TypeScript</span><span>Java 21</span><span>Spring Boot</span><span>Python</span><span>FastAPI</span><span>PostgreSQL</span><span>S3-compatible storage</span></div>
-
-                  <div class="case-actions">
-                    <a class="case-link magnetic" href="case-saxo.html"><span data-es="Ver case study" data-en="View case study">Ver case study</span><b>→</b></a>
-                    <a class="case-link case-link-muted magnetic" href="https://github.com/EnzoAA004/InstrumentalSW_AIModule" target="_blank" rel="noreferrer"><span data-es="Repositorio" data-en="Repository">Repositorio</span> <b>↗</b></a>
-                  </div>
-                </div>
-
-                <div class="system-case-visual">
-                  <div class="case-visual-head"><span>SYSTEM MAP</span><span>EA / SAXO-01</span></div>
-                  <div class="saxo-architecture">
-                    <div class="arch-column">
-                      <span class="arch-label">EXPERIENCE</span>
-                      <div class="arch-node arch-node-main"><small>Browser</small><strong>Next.js</strong><em>review / edit / playback</em></div>
-                    </div>
-                    <div class="arch-connector"><i></i><span>HTTPS</span></div>
-                    <div class="arch-column">
-                      <span class="arch-label">PRODUCT API</span>
-                      <div class="arch-node arch-node-main"><small>Java 21</small><strong>Spring Boot</strong><em>gateway / validation</em></div>
-                    </div>
-                    <div class="arch-connector"><i></i><span>INTERNAL</span></div>
-                    <div class="arch-column">
-                      <span class="arch-label">AI / PROCESSING</span>
-                      <div class="arch-node arch-node-accent"><small>Python</small><strong>FastAPI</strong><em>pipeline / revisions</em></div>
-                    </div>
-                  </div>
-                  <div class="case-data-flow">
-                    <div><span>01</span><strong>Upload</strong><small>MP3 / WAV</small></div>
-                    <i>→</i>
-                    <div><span>02</span><strong>Process</strong><small>audio → notes</small></div>
-                    <i>→</i>
-                    <div><span>03</span><strong>Review</strong><small>immutable revisions</small></div>
-                    <i>→</i>
-                    <div><span>04</span><strong>Export</strong><small>MIDI / XML / SVG</small></div>
-                  </div>
-                  <div class="case-status-strip">
-                    <span><i class="status-live"></i><b data-es="IMPLEMENTADO" data-en="IMPLEMENTED">IMPLEMENTADO</b> Postgres jobs · queue/worker · object storage · review/edit · artifacts</span>
-                  </div>
-                </div>
-              </div>
-            </article>
-
-            <article class="system-case system-case-amenities reveal" data-project-domains="backend frontend mobile cloud" data-href="case-amenities.html" data-cursor="EXPLORE">
-              <div class="system-case-top">
-                <div class="system-case-id"><span>CASE 02</span><i></i><span data-es="PRODUCT ENGINEERING · PILOTO" data-en="PRODUCT ENGINEERING · PILOT">PRODUCT ENGINEERING · PILOTO</span></div>
-                <div class="system-case-year">2026</div>
-              </div>
-              <div class="system-case-grid">
-                <div class="system-case-copy">
-                  <p class="project-kicker">Residential Amenities Platform</p>
-                  <h3 data-es="Reservas, pagos y administración para amenities con reglas reales de negocio." data-en="Reservations, payments and administration for amenities with real business rules.">Reservas, pagos y administración para amenities con reglas reales de negocio.</h3>
-                  <p data-es="Producto pensado para un edificio piloto de 10 unidades, con backend .NET, cliente Angular/Ionic, PostgreSQL y flujos completos para residentes y administración. Incluye pricing autoritativo de servidor, concurrencia, pagos, auditoría y decisiones de producto documentadas." data-en="A product designed for a 10-unit pilot building, with a .NET backend, Angular/Ionic client, PostgreSQL and complete resident/admin flows. It includes server-authoritative pricing, concurrency control, payments, auditability and documented product decisions.">Producto pensado para un edificio piloto de 10 unidades, con backend .NET, cliente Angular/Ionic, PostgreSQL y flujos completos para residentes y administración. Incluye pricing autoritativo de servidor, concurrencia, pagos, auditoría y decisiones de producto documentadas.</p>
-
-                  <div class="case-proof-grid">
-                    <div><strong>10</strong><span data-es="unidades del piloto" data-en="pilot units">unidades del piloto</span></div>
-                    <div><strong>RBAC</strong><span data-es="residente / administrador" data-en="resident / administrator">residente / administrador</span></div>
-                    <div><strong>CI</strong><span data-es="backend + full stack" data-en="backend + full stack">backend + full stack</span></div>
-                  </div>
-
-                  <div class="tech-row"><span>.NET</span><span>ASP.NET Core</span><span>Angular</span><span>Ionic</span><span>PostgreSQL</span><span>SignalR</span><span>Docker</span><span>GitHub Actions</span></div>
-
-                  <div class="case-actions">
-                    <a class="case-link magnetic" href="case-amenities.html"><span data-es="Ver case study" data-en="View case study">Ver case study</span><b>→</b></a>
-                    <a class="case-link case-link-muted magnetic" href="https://resamen-staging-web.lemonsea-e25fd13d.canadacentral.azurecontainerapps.io" target="_blank" rel="noreferrer"><span data-es="Staging preparado" data-en="Prepared staging">Staging preparado</span><b>↗</b></a>
-                    <a class="case-link case-link-muted magnetic" href="https://github.com/EnzoAA004/residential-amenities-platform" target="_blank" rel="noreferrer"><span data-es="Repositorio" data-en="Repository">Repositorio</span><b>↗</b></a>
-                  </div>
-                </div>
-
-                <div class="system-case-visual">
-                  <div class="case-visual-head"><span>PRODUCT / DELIVERY</span><span>EA / RAP-01</span></div>
-                  <div class="amenity-stack">
-                    <div class="amenity-ui">
-                      <div class="mini-app-top"><span></span><strong>SUM / RESERVAS</strong><i></i></div>
-                      <div class="mini-calendar">
-                        <b></b><b class="is-booked"></b><b></b><b></b><b></b><b class="is-selected"></b><b></b>
-                        <b></b><b></b><b class="is-booked"></b><b></b><b></b><b></b><b></b>
-                      </div>
-                      <div class="mini-booking"><span data-es="Evento · tarde" data-en="Event · afternoon">Evento · tarde</span><strong>ARS 5.000</strong></div>
-                    </div>
-                    <div class="amenity-flow">
-                      <span>Angular / Ionic</span><i>→</i><span>ASP.NET Core</span><i>→</i><span>PostgreSQL</span>
-                    </div>
-                    <div class="amenity-modules">
-                      <span>RBAC</span><span>Pricing</span><span>Locks / Holds</span><span>Mercado Pago</span><span>Audit</span><span>Admin</span>
-                    </div>
-                  </div>
-                  <div class="case-roadmap">
-                    <div><span class="roadmap-state done">PREPARED</span><strong>Azure staging · Terraform · OIDC · ACR · Container Apps</strong></div>
-                    <div><span class="roadmap-state done">DEFINED</span><strong>Docker image push · revision deploy · client/API smoke check</strong></div>
-                  </div>
-                  <div class="case-status-strip">
-                    <span><i class="status-live"></i><b data-es="DELIVERY PREPARADA" data-en="DELIVERY PREPARED">DELIVERY PREPARADA</b> Backend · client · PostgreSQL · ACR · Container Apps · OIDC · smoke checks definidos</span>
-                  </div>
-                </div>
-              </div>
-            </article>
-
-            <article class="system-case system-case-cloud reveal" data-project-domains="backend cloud distributed" data-href="case-cloud-native.html" data-cursor="EXPLORE">
-              <div class="system-case-top">
-                <div class="system-case-id"><span>CASE 03</span><i></i><span data-es="CLOUD-NATIVE LAB · OBSERVABILIDAD" data-en="CLOUD-NATIVE LAB · OBSERVABILITY">CLOUD-NATIVE LAB · OBSERVABILIDAD</span></div>
-                <div class="system-case-year">2026</div>
-              </div>
-              <div class="system-case-grid">
-                <div class="system-case-copy">
-                  <p class="project-kicker">Spring Cloud Microservices Lab</p>
-                  <h3 data-es="Microservicios operables: discovery, gateway, mensajería, tracing y logs." data-en="Operable microservices: discovery, gateway, messaging, tracing and logs.">Microservicios operables: discovery, gateway, mensajería, tracing y logs.</h3>
-                  <p data-es="Laboratorio de arquitectura con Java 21 y Spring Boot 3.4 para experimentar con concerns que aparecen fuera del CRUD: configuración centralizada, service discovery, API Gateway, seguridad, eventos, observabilidad distribuida y ejecución reproducible con Docker." data-en="Architecture lab with Java 21 and Spring Boot 3.4 for experimenting with concerns beyond CRUD: centralized configuration, service discovery, API Gateway, security, events, distributed observability and reproducible Docker execution.">Laboratorio de arquitectura con Java 21 y Spring Boot 3.4 para experimentar con concerns que aparecen fuera del CRUD: configuración centralizada, service discovery, API Gateway, seguridad, eventos, observabilidad distribuida y ejecución reproducible con Docker.</p>
-
-                  <div class="case-proof-grid">
-                    <div><strong>5+</strong><span data-es="servicios Spring" data-en="Spring services">servicios Spring</span></div>
-                    <div><strong>2</strong><span data-es="brokers intercambiables" data-en="interchangeable brokers">brokers intercambiables</span></div>
-                    <div><strong>TRACE</strong><span data-es="Zipkin + logs correlacionados" data-en="Zipkin + correlated logs">Zipkin + logs correlacionados</span></div>
-                  </div>
-
-                  <div class="tech-row"><span>Java 21</span><span>Spring Cloud</span><span>Eureka</span><span>Gateway</span><span>RabbitMQ</span><span>Kafka</span><span>Zipkin</span><span>ELK</span><span>Docker</span><span>k6</span></div>
-
-                  <div class="case-actions">
-                    <a class="case-link magnetic" href="case-cloud-native.html"><span data-es="Ver case study" data-en="View case study">Ver case study</span><b>→</b></a>
-                    <a class="case-link case-link-muted magnetic" href="https://github.com/EnzoAA004/arqApps_VersionEnzo" target="_blank" rel="noreferrer"><span data-es="Repositorio" data-en="Repository">Repositorio</span><b>↗</b></a>
-                  </div>
-                </div>
-
-                <div class="system-case-visual">
-                  <div class="case-visual-head"><span>DISTRIBUTED RUNTIME</span><span>EA / CLOUD-01</span></div>
-                  <div class="cloud-topology">
-                    <div class="cloud-entry"><small>CLIENT</small><strong>API Gateway</strong></div>
-                    <div class="cloud-line vertical"></div>
-                    <div class="cloud-services">
-                      <div><small>IDENTITY</small><strong>Auth</strong></div>
-                      <div><small>DOMAIN</small><strong>Inventory</strong></div>
-                      <div><small>DOMAIN</small><strong>Orders</strong></div>
-                      <div><small>EVENT</small><strong>Notification</strong></div>
-                    </div>
-                    <div class="cloud-bus"><span>RabbitMQ</span><b>OR</b><span>Kafka</span></div>
-                    <div class="cloud-observe">
-                      <span><i></i>Zipkin / traces</span>
-                      <span><i></i>ELK / logs</span>
-                      <span><i></i>Eureka / discovery</span>
-                    </div>
-                  </div>
-                  <div class="case-status-strip">
-                    <span><i class="status-live"></i><b data-es="EJECUCIÓN" data-en="RUNTIME">EJECUCIÓN</b> Docker Compose profiles · healthchecks · broker switching · load test</span>
-                  </div>
-                </div>
-              </div>
-            </article>
-          </div>
-
-          <div class="project-archive">
-            <div class="archive-heading reveal">
-              <div>
-                <span class="archive-index">04—09</span>
-                <h3 data-es="Selected experiments & systems." data-en="Selected experiments & systems.">Selected experiments & systems.</h3>
-              </div>
-              <p data-es="Proyectos que amplían el mapa técnico: mobile, event-driven, QR, data science y sistemas aplicados, sin competir visualmente con los tres casos principales." data-en="Projects that broaden the technical map: mobile, event-driven, QR, data science and applied systems, without visually competing with the three primary cases.">Proyectos que amplían el mapa técnico: mobile, event-driven, QR, data science y sistemas aplicados, sin competir visualmente con los tres casos principales.</p>
-            </div>
-
-            <div class="archive-grid">
-              <article class="archive-card reveal" data-project-domains="backend frontend distributed" data-cursor="VIEW">
-                <div class="archive-card-top"><span>04</span><span>EVENT-DRIVEN</span></div>
-                <h4>UniCamart</h4>
-                <p data-es="E-commerce distribuido por dominios con venta web, CRM/inventario, analytics y un core de mensajería desacoplado sobre Kafka." data-en="Domain-distributed e-commerce with web sales, CRM/inventory, analytics and a decoupled Kafka messaging core.">E-commerce distribuido por dominios con venta web, CRM/inventario, analytics y un core de mensajería desacoplado sobre Kafka.</p>
-                <div class="archive-tech"><span>Java 21</span><span>React</span><span>Kafka</span><span>Keycloak</span></div>
-              </article>
-
-              <article class="archive-card reveal" data-project-domains="backend cloud distributed" data-cursor="VIEW">
-                <div class="archive-card-top"><span>05</span><span>APPLIED SYSTEM</span></div>
-                <h4>Florería Carlitos</h4>
-                <p data-es="Ecosistema de servicios para e-commerce y operación interna: CRM, ventas locales, envíos, analytics, pagos y eventos." data-en="Service ecosystem for e-commerce and store operations: CRM, local sales, shipping, analytics, payments and events.">Ecosistema de servicios para e-commerce y operación interna: CRM, ventas locales, envíos, analytics, pagos y eventos.</p>
-                <div class="archive-tech"><span>Spring Boot</span><span>Kafka</span><span>Mercado Pago</span><span>VPS</span></div>
-              </article>
-
-              <article class="archive-card reveal" data-project-domains="backend mobile distributed" data-cursor="VIEW">
-                <div class="archive-card-top"><span>06</span><span>REAL TIME · MOBILE</span></div>
-                <h4>SubastAR</h4>
-                <p data-es="Marketplace de subastas con backend Spring, cliente React Native/Expo, persistencia relacional e interacciones en tiempo real." data-en="Auction marketplace with a Spring backend, React Native/Expo client, relational persistence and real-time interactions.">Marketplace de subastas con backend Spring, cliente React Native/Expo, persistencia relacional e interacciones en tiempo real.</p>
-                <div class="archive-tech"><span>Java 21</span><span>WebSocket</span><span>React Native</span><span>Cloudinary</span></div>
-                <div class="archive-links"><a href="https://github.com/EnzoAA004/BackEnd-SubastAR-EnzoVersion3eraEntrega" target="_blank" rel="noreferrer">API ↗</a><a href="https://github.com/EnzoAA004/FrontEnd-SubastAR-EnzoVersion3eraEntrega" target="_blank" rel="noreferrer">App ↗</a></div>
-              </article>
-
-              <article class="archive-card reveal" data-project-domains="backend mobile" data-cursor="VIEW">
-                <div class="archive-card-top"><span>07</span><span>MOBILE · TEAM</span></div>
-                <h4>ViMa</h4>
-                <p data-es="Gestión de turnos médicos con Spring Boot, React Native/Expo, JWT, Redux Toolkit, estados y flujos para pacientes y profesionales." data-en="Medical appointment management with Spring Boot, React Native/Expo, JWT, Redux Toolkit and patient/professional flows.">Gestión de turnos médicos con Spring Boot, React Native/Expo, JWT, Redux Toolkit, estados y flujos para pacientes y profesionales.</p>
-                <div class="archive-tech"><span>Java 17</span><span>Expo</span><span>Redux</span><span>REST</span></div>
-                <div class="archive-links"><a href="https://github.com/EnzoAA004/DesarrolloAPSI" target="_blank" rel="noreferrer">Backend ↗</a></div>
-              </article>
-
-              <article class="archive-card reveal" data-project-domains="frontend backend" data-cursor="VIEW">
-                <div class="archive-card-top"><span>08</span><span>PRODUCT · QR</span></div>
-                <h4>EcoLoop</h4>
-                <p data-es="MVP navegable para trazabilidad de envases reutilizables: QR reales, entrega/devolución, Prisma/SQLite, métricas y vista pública mobile-first." data-en="Navigable reusable-container traceability MVP: real QR codes, handout/return flows, Prisma/SQLite, metrics and a mobile-first public view.">MVP navegable para trazabilidad de envases reutilizables: QR reales, entrega/devolución, Prisma/SQLite, métricas y vista pública mobile-first.</p>
-                <div class="archive-tech"><span>Next.js</span><span>TypeScript</span><span>Prisma</span><span>QR Scanner</span></div>
-                <div class="archive-links"><a href="https://github.com/EnzoAA004/TecnologiaEInnovacion---TPO-EcoLoop" target="_blank" rel="noreferrer">Código ↗</a></div>
-              </article>
-
-              <article class="archive-card reveal" data-project-domains="data" data-cursor="VIEW">
-                <div class="archive-card-top"><span>09</span><span>DATA SCIENCE</span></div>
-                <h4 data-es="Argentina socioeconómica" data-en="Argentina socioeconomic data">Argentina socioeconómica</h4>
-                <p data-es="Integración de fuentes provinciales, EDA, clustering KMeans, regresión lineal y una interfaz Streamlit para explorar resultados." data-en="Provincial data-source integration, EDA, KMeans clustering, linear regression and a Streamlit interface for exploring results.">Integración de fuentes provinciales, EDA, clustering KMeans, regresión lineal y una interfaz Streamlit para explorar resultados.</p>
-                <div class="archive-tech"><span>Python</span><span>Pandas</span><span>scikit-learn</span><span>Streamlit</span></div>
-                <div class="archive-links"><a href="https://github.com/EnzoAA004/CienciaDeDatosTPO-Grupo03" target="_blank" rel="noreferrer">Código ↗</a></div>
-              </article>
-            </div>
-
-            <div class="filter-empty" id="filterEmpty" hidden>
-              <span>∅</span>
-              <p data-es="No hay proyectos visibles para este filtro." data-en="No projects are visible for this filter.">No hay proyectos visibles para este filtro.</p>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section class="section about-section" id="about">
-        <div class="container about-grid">
-          <div class="section-title-sticky reveal"><p class="section-number">06</p><h2 data-es="Cómo trabajo" data-en="How I work">Cómo trabajo</h2></div>
-          <div class="about-content">
-            <div class="about-statement reveal"><p data-es="Me interesa entender qué problema resuelve un sistema antes de escribir código. Desde ahí priorizo contratos claros, separación de responsabilidades, seguridad, validaciones explícitas y decisiones que pueda defender técnicamente." data-en="I like to understand the problem a system solves before writing code. From there I prioritize clear contracts, responsibility boundaries, security, explicit validation and technical decisions I can defend.">Me interesa entender qué problema resuelve un sistema antes de escribir código. Desde ahí priorizo contratos claros, separación de responsabilidades, seguridad, validaciones explícitas y decisiones que pueda defender técnicamente.</p></div>
-            <div class="principles-grid">
-              <article class="principle reveal"><span>01</span><h3 data-es="Backend primero" data-en="Backend-first">Backend primero</h3><p data-es="APIs, dominio, autenticación, persistencia, integración y lógica de negocio son mi foco principal." data-en="APIs, domain logic, authentication, persistence, integration and business logic are my main focus.">APIs, dominio, autenticación, persistencia, integración y lógica de negocio son mi foco principal.</p></article>
-              <article class="principle reveal"><span>02</span><h3 data-es="Arquitectura con intención" data-en="Intentional architecture">Arquitectura con intención</h3><p data-es="Uso microservicios, eventos o capas adicionales cuando resuelven un límite concreto del sistema." data-en="I use microservices, events or additional layers when they solve a concrete system boundary.">Uso microservicios, eventos o capas adicionales cuando resuelven un límite concreto del sistema.</p></article>
-              <article class="principle reveal"><span>03</span><h3 data-es="Calidad verificable" data-en="Verifiable quality">Calidad verificable</h3><p data-es="Tests, tipado, linting, contratos y CI forman parte del desarrollo, especialmente en mis proyectos más recientes." data-en="Tests, typing, linting, contracts and CI are part of development, especially in my most recent projects.">Tests, tipado, linting, contratos y CI forman parte del desarrollo, especialmente en mis proyectos más recientes.</p></article>
-              <article class="principle reveal"><span>04</span><h3 data-es="Producto completo" data-en="Whole product">Producto completo</h3><p data-es="Puedo moverme entre backend, frontend, mobile y datos para integrar una solución de punta a punta." data-en="I can work across backend, frontend, mobile and data layers to integrate an end-to-end solution.">Puedo moverme entre backend, frontend, mobile y datos para integrar una solución de punta a punta.</p></article>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section class="section stack-section" id="stack">
-        <div class="container">
-          <div class="section-heading compact reveal"><div><p class="section-number">07</p><h2 data-es="Stack técnico" data-en="Technical stack">Stack técnico</h2></div></div>
-          <div class="stack-grid">
-            <article class="stack-card reveal"><span class="stack-label">BACKEND</span><h3>Java / Spring</h3><p>Java 17/21, Spring Boot, Spring Security, Spring Data JPA, Maven, REST APIs, WebSocket, Flyway.</p></article>
-            <article class="stack-card reveal"><span class="stack-label">PYTHON / AI</span><h3>Python / FastAPI</h3><p>FastAPI, pytest, mypy, Ruff, data pipelines, audio processing, Pandas y scikit-learn.</p></article>
-            <article class="stack-card reveal"><span class="stack-label">FRONTEND</span><h3>TypeScript / React</h3><p>TypeScript, React, Next.js, React Native, Expo, Redux Toolkit y diseño responsive.</p></article>
-            <article class="stack-card reveal"><span class="stack-label">DATA</span><h3>SQL / Persistence</h3><p>PostgreSQL, MySQL, SQL Server, JPA/Hibernate, modelado relacional y migraciones.</p></article>
-            <article class="stack-card reveal"><span class="stack-label">DISTRIBUTED</span><h3>Events / Security</h3><p>Kafka, RabbitMQ, Keycloak, JWT/OAuth2, API Gateway, Service Discovery y mensajería event-driven.</p></article>
-            <article class="stack-card reveal"><span class="stack-label">QUALITY / INFRA</span><h3>Engineering workflow</h3><p>Git, GitHub, Docker, CI, TDD, automated tests, coverage gates, linting, static typing, Postman/Insomnia.</p></article>
-          </div>
-        </div>
-      </section>
-
-      <section class="section contact-section" id="contact">
-        <div class="container contact-grid reveal">
-          <div><p class="section-number">08</p><h2 data-es="Hablemos" data-en="Let's talk">Hablemos</h2><p data-es="Estoy disponible para mi primera oportunidad formal como Software Engineer Jr, Backend Developer Jr, Java/Spring Developer Jr o Full Stack Developer Jr. Puedo aportar en sistemas reales y seguir expandiendo mi alcance técnico desde un núcleo backend sólido." data-en="I am available for my first formal opportunity as a Junior Software Engineer, Junior Backend Developer, Junior Java/Spring Developer or Junior Full Stack Developer. I can contribute to real systems while expanding my technical range from a solid backend core.">Estoy disponible para mi primera oportunidad formal como Software Engineer Jr, Backend Developer Jr, Java/Spring Developer Jr o Full Stack Developer Jr. Puedo aportar en sistemas reales y seguir expandiendo mi alcance técnico desde un núcleo backend sólido.</p></div>
-          <div class="contact-links">
-            <a href="mailto:enzoandreaasplanatti@gmail.com"><span>Email</span><strong>enzoandreaasplanatti@gmail.com</strong></a>
-            <a href="tel:+5491125402106"><span data-es="Teléfono" data-en="Phone">Teléfono</span><strong>+54 9 11 2540-2106</strong></a>
-            <a href="https://www.linkedin.com/in/enzo-asplanatti" target="_blank" rel="noreferrer"><span>LinkedIn</span><strong>linkedin.com/in/enzo-asplanatti</strong></a>
-            <a href="https://github.com/EnzoAA004" target="_blank" rel="noreferrer"><span>GitHub</span><strong>github.com/EnzoAA004</strong></a>
-            <a href="cv-es.html"><span data-es="Currículum" data-en="Spanish CV">Currículum</span><strong data-es="Abrir CV en español" data-en="Open Spanish CV">Abrir CV en español</strong></a>
-            <a href="resume-en.html"><span data-es="Resume" data-en="Resume">Resume</span><strong data-es="Abrir resume en inglés" data-en="Open English resume">Abrir resume en inglés</strong></a>
-          </div>
-        </div>
-      </section>
-    </main>
-
-    <footer class="site-footer"><div class="container footer-inner"><span>Enzo Asplanatti</span><span id="footerYear"></span><a href="#top" data-es="Volver arriba" data-en="Back to top">Volver arriba</a></div></footer>
-    <div class="custom-cursor" id="customCursor" aria-hidden="true"><span>OPEN</span></div>
-    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
-    <script src="script.js"></script>
-  </body>
+    <section class="contact-section" id="contact"><div class="container contact-grid"><div><div class="eyebrow"><span class="live-dot"></span><span data-es="SIGUIENTE PASO" data-en="NEXT STEP">SIGUIENTE PASO</span></div><h2 data-es="¿Construimos<br><em>algo juntos?</em>" data-en="Let's build<br><em>something together.</em>">¿Construimos<br><em>algo juntos?</em></h2><p data-es="Estoy abierto a oportunidades en desarrollo backend, full stack e ingeniería de software." data-en="I'm open to opportunities in backend, full stack and software engineering.">Estoy abierto a oportunidades en desarrollo backend, full stack e ingeniería de software.</p></div><div class="contact-action"><a href="mailto:enzoandreaasplanatti@gmail.com" class="email-big">enzoandreaasplanatti@gmail.com <span>↗</span></a><div class="socials"><a href="https://www.linkedin.com/in/enzo-asplanatti" target="_blank" rel="noopener noreferrer">LINKEDIN ↗</a><a href="https://github.com/EnzoAA004" target="_blank" rel="noopener noreferrer">GITHUB ↗</a></div></div></div></section>
+  </main>
+  <footer class="footer"><div class="container footer-content"><a href="#top" class="footer-brand">EA<span>.</span></a><span>© <span data-year>2026</span> ENZO ASPLANATTI</span><span data-es="DISEÑO, PRODUCTO E INGENIERÍA" data-en="DESIGN, PRODUCT & ENGINEERING">DISEÑO, PRODUCTO E INGENIERÍA</span><a href="#top" aria-label="Volver arriba">↑</a></div></footer>
+</body>
 </html>
