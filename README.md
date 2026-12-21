@@ -1,32 +1,34 @@
-# Portfolio — Enzo Asplanatti
+# Portfolio — Enzo Andrea Asplanatti
 
 Sitio público: **https://enzoaa004.github.io/PortfolioEnzoAsplanatti/**
 
-Portfolio visual de **Enzo Andrea Asplanatti**, orientado a ingeniería de software, Backend, Full Stack, Data & AI.
+Portfolio visual enfocado en **Backend, Full Stack e inteligencia artificial aplicada**.
 
-## MIRAL — proyecto destacado
+## MIRAL — tesis
 
-**MIRAL** es el prototipo académico de tesis desarrollado junto a **Francisco** para Ingeniería Informática en UADE. La tesis fue presentada y aprobada el **11 de diciembre de 2026**, con una calificación de **9/10**. La titulación formal sigue pendiente.
+MIRAL es el prototipo académico de análisis asistido de resonancias magnéticas lumbares desarrollado junto a **Francisco Ezequiel Fabrello** como proyecto final de Ingeniería Informática en UADE. Fue presentado y aprobado el **11 de diciembre de 2026**; el título formal aún está pendiente.
 
-El portfolio presenta exclusivamente el producto y una selección de capturas de interfaces con identificadores de prueba:
-- Lista de trabajo de estudios.
-- Flujo guiado de carga.
-- Registro de revisión profesional.
+Presentación pública **estática**, con capturas de interfaces de prueba desidentificadas: lista de trabajo, carga guiada y revisión profesional. No incluye código fuente, modelos ni instrucciones de implementación. El entorno en GCP permanece detenido para evitar costos.
 
-Es una **muestra visual estática**, no una demo conectada a servicios. La infraestructura en GCP se encuentra detenida para evitar costos. No se incluyen código fuente, pesos del modelo, configuraciones de despliegue ni detalles de implementación de MIRAL.
+El prototipo tiene potencial de evolución hacia un producto real, pero actualmente no se ofrece ni desarrolla con ese fin. No es un dispositivo médico, no produce diagnósticos clínicos y requiere revisión profesional.
 
-**Aviso:** MIRAL es un prototipo de investigación y docencia; no es un dispositivo médico, no está destinado al diagnóstico clínico y requiere revisión humana.
+### Autores y contacto
+- **Enzo Andrea Asplanatti** — [Email](mailto:enzoandreaasplanatti@gmail.com) · [LinkedIn](https://www.linkedin.com/in/enzo-asplanatti) · [GitHub](https://github.com/EnzoAA004)
+- **Francisco Ezequiel Fabrello** — [LinkedIn](https://ar.linkedin.com/in/francisco-fabrello) · [GitHub](https://github.com/FranEFabrello)
 
-## Estructura del portfolio
+## Otro proyecto visible
 
-- index.html — landing visual, galería, proyectos y contacto.
-- case-miral.html — caso visual de tesis.
-- portfolio-refresh.css y portfolio-refresh.js — estilos e interacciones sin backend.
-- assets/miral-*.png — capturas de interfaces académicas/de prueba.
-- case-saxo.html, case-amenities.html, case-cloud-native.html — casos previos conservados.
+**InstrumentalSW / Saxo** — desarrollo de transcripción musical asistida. Su caso técnico mantiene su descripción de producto, arquitectura y decisiones de ingeniería.
+
+Los otros trabajos inconclusos no se muestran en la publicación.
 
 ## Publicación
 
-Sitio estático hospedado en GitHub Pages sobre el mismo repositorio y la misma URL pública. No requiere dependencias de build ni servicios cloud activos para mostrarse.
+El sitio se entrega por GitHub Pages en el mismo repositorio y conserva su URL histórica.
 
-© Enzo Asplanatti. Proyecto de tesis MIRAL: desarrollo conjunto con Francisco.
+Archivos principales:
+- `index.html`: portada, MIRAL, InstrumentalSW, perfil y contacto.
+- `case-miral.html`: recorrido visual de la tesis.
+- `case-saxo.html`: caso técnico del proyecto de transcripción.
+- `portfolio-refresh.css` / `portfolio-refresh.js`: experiencia estática y bilingüe.
+- `engineering-mark.svg`: logo de ingeniería y favicon.
